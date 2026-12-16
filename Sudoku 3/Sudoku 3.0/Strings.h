@@ -228,12 +228,12 @@ namespace Sudoku_3_0
                 }
             case StringId::ButtonUndo:
                 switch (lang) {
-                case Language::Ukrainian: return L"Відм.";
+                case Language::Ukrainian: return L"Назад";
                 default:                 return L"Undo";
                 }
             case StringId::ButtonRedo:
                 switch (lang) {
-                case Language::Ukrainian: return L"Повтор.";
+                case Language::Ukrainian: return L"Вперед";
                 default:                 return L"Redo";
                 }
             case StringId::ButtonPencil:
@@ -744,12 +744,12 @@ namespace Sudoku_3_0
                 }
             case StringId::ButtonCopyPuzzle:
                 switch (lang) {
-                case Language::Ukrainian: return L"Скопіювати задачу";
+                case Language::Ukrainian: return L"Копія задачі";
                 default:                 return L"Copy Puzzle";
                 }
             case StringId::ButtonCopySolution:
                 switch (lang) {
-                case Language::Ukrainian: return L"Скопіювати розв'язок";
+                case Language::Ukrainian: return L"Копія розв'язку";
                 default:                 return L"Copy Solution";
                 }
             case StringId::MenuPastePuzzle:
