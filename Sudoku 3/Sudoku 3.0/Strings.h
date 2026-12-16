@@ -537,14 +537,14 @@ namespace Sudoku_3_0
                         L"Судоку — це сітка дев’ять на дев’ять клітинок, розділена на дев’ять підсіток або «регіонів» розміром три на три клітинки.\n\n"
                         L"Мета судоку — вписати цифру від 1 до 9 у кожну клітинку так, "
                         L"щоб кожен горизонтальний рядок, вертикальний стовпець і регіон містили кожну цифру рівно один раз.\n\n"
-                        L"Задача судоку має лише один розв’язок.";
+                        L"Правильна задача судоку має рівно один розв’язок.";
                 default:
                     return L"Solving a sudoku puzzle can be rather tricky, but the rules of the game are quite simple.\n\n"
                         L"A sudoku puzzle is a grid of nine by nine cells, divided into "
                         L"nine subgrids, or “regions”, of three by three cells.\n\n"
                         L"The objective of sudoku is to enter a digit from 1 through 9 in each cell, in such a way "
                         L"that each horizontal row, vertical column and region contains each digit exactly once.\n\n"
-                        L"A sudoku puzzle has only one solution.";
+                        L"A proper sudoku puzzle has exactly one solution.";
                 }
             case StringId::DialogFeaturesText:
                 // Composed from the per-action Feature* strings (also used as button tooltips)
@@ -564,41 +564,47 @@ namespace Sudoku_3_0
             case StringId::DialogHintsAndTipsText:
                 switch (lang) {
                 case Language::Ukrainian:
-                    return L"Ви можете зберегти гру в будь-який момент і відкрити її пізніше.\n\n"
-                        L"Натисніть на будь-яку клітинку, яку хочете заповнити, щоб побачити варіанти.\n\n"
-                        L"Якщо введену вами цифру підсвічено червоним,\n"
-                        L"вона конфліктує з наявними цифрами.\n\n"
-                        L"Натисніть кнопку «Підказка», щоб увімкнути або вимкнути режим підказок.\n\n"
+                    return L"Гра автоматично зберігається, коли ви закриваєте застосунок, і продовжується під час наступного запуску.\n"
+                        L"Також ви можете зберегти гру в будь-який момент і відкрити її пізніше.\n\n"
+                        L"Натисніть на будь-яку клітинку, яку хочете заповнити, щоб побачити варіанти.\n"
+                        L"Якщо введену вами цифру підсвічено червоним, вона вже є в цьому рядку, стовпці чи регіоні.\n\n"
+                        L"У режимі олівця натисніть у клітинці на місце позначки цифри, щоб додати або прибрати її.\n"
+                        L"Увімкніть режим підказок кнопкою «Підказка», а потім натисніть на клітинку, щоб відкрити її цифру.\n"
+                        L"Пункт «Параметри › Кандидати» показує, які цифри ще можна вписати в клітинку.\n\n"
+                        L"Перемога чиста, якщо ви розв’язали задачу без підказок, кандидатів, «Виправити» та «Здатися». "
+                        L"Почати спочатку можна.\n\n"
                         L"Натисніть і утримуйте будь-де, щоб перетягнути вікно.";
                 default:
-                    return L"You can save the game anytime and open it later.\n\n"
-                        L"Click any cell you want to fill to see the options.\n\n"
-                        L"If a number you entered is highlighted in red,\n"
-                        L"it conflicts with existing numbers.\n\n"
-                        L"Click the Hint button to toggle hint mode.\n\n"
+                    return L"Your game is saved automatically when you close the app and resumes the next time you start it.\n"
+                        L"You can also save a game anytime and open it later.\n\n"
+                        L"Click any cell you want to fill to see the options.\n"
+                        L"If a digit you entered is highlighted in red, it already appears in its row, column or region.\n\n"
+                        L"In pencil mode, click where a digit’s mark goes in a cell to add or remove it.\n"
+                        L"Turn on hint mode with the Hint button, then click a cell to reveal its digit.\n"
+                        L"Options › Candidates shows which digits can still go in a cell.\n\n"
+                        L"A win is clean if you solve the puzzle without hints, candidates, Fix or Give Up. "
+                        L"Restarting is fine.\n\n"
                         L"Press and hold anywhere to drag the window.";
                 }
             case StringId::DialogKeyboardText:
                 switch (lang) {
                 case Language::Ukrainian:
                     return L"Гра повністю підтримує клавіатуру.\n\n"
-                        L"Натисніть Tab, щоб вибрати клітинки.\n"
-                        L"Використовуйте Tab або клавіші зі стрілками для навігації між клітинками.\n"
-                        L"Натисніть Enter або Пробіл, щоб відкрити вибір цифри для клітинки.\n"
-                        L"Натисніть Backspace або Delete, щоб очистити вибрану клітинку.\n"
-                        L"Натисніть цифрову клавішу для швидкого заповнення вибраної клітинки.\n\n"
-                        L"Усі кнопки мають гарячі клавіші.\n"
-                        L"Список гарячих клавіш можна переглянути в головному меню.\n"
+                        L"Використовуйте Tab або клавіші зі стрілками, щоб переходити між клітинками.\n"
+                        L"Натисніть Enter або Пробіл, щоб відкрити панель цифр для клітинки.\n"
+                        L"Натисніть цифрову клавішу, щоб швидко заповнити вибрану клітинку.\n"
+                        L"Натисніть 0, Backspace або Delete, щоб очистити вибрану клітинку.\n"
+                        L"Натисніть Esc, щоб закрити панель цифр.\n\n"
+                        L"Кожна кнопка має сполучення клавіш, указане поруч із її командою в меню.\n"
                         L"Дію «Вперед» також можна виконати клавішами Ctrl+Shift+Z.";
                 default:
                     return L"The game has full keyboard support.\n\n"
-                        L"Press Tab to select cells.\n"
-                        L"Use Tab or the arrow keys to navigate between cells.\n"
-                        L"Press Enter or Space to open the number selection for a cell.\n"
-                        L"Press Backspace or Delete to clear the selected cell.\n"
-                        L"Press a number key to quickly fill the selected cell.\n\n"
-                        L"All buttons have hotkeys.\n"
-                        L"You can see the list of hotkeys in the main menu.\n"
+                        L"Use Tab or the arrow keys to move between cells.\n"
+                        L"Press Enter or Space to open the number pad for a cell.\n"
+                        L"Press a number key to quickly fill the selected cell.\n"
+                        L"Press 0, Backspace or Delete to clear the selected cell.\n"
+                        L"Press Esc to close the number pad.\n\n"
+                        L"Every button has a keyboard shortcut, shown next to its command in the menus.\n"
                         L"Redo also works with Ctrl+Shift+Z.";
                 }
 
