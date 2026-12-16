@@ -223,7 +223,7 @@ namespace Sudoku_3_0
                 }
             case StringId::ButtonSolve:
                 switch (lang) {
-                case Language::Ukrainian: return L"Розв'язати задачу";
+                case Language::Ukrainian: return L"Розв’язати задачу";
                 default:                 return L"Solve Puzzle";
                 }
             case StringId::ButtonUndo:
@@ -251,7 +251,7 @@ namespace Sudoku_3_0
             case StringId::TooltipTimer:
                 switch (lang) {
                 case Language::Ukrainian: return L"Час, витрачений на поточну задачу";
-                default:                 return L"Time spent on current puzzle";
+                default:                 return L"Time spent on the current puzzle";
                 }
             case StringId::DifficultyVeryEasy:
                 switch (lang) {
@@ -297,7 +297,7 @@ namespace Sudoku_3_0
                 }
             case StringId::MenuMinimize:
                 switch (lang) {
-                case Language::Ukrainian: return L"Мінімізувати";
+                case Language::Ukrainian: return L"Згорнути";
                 default:                 return L"Minimize";
                 }
             case StringId::MenuExit:
@@ -349,7 +349,7 @@ namespace Sudoku_3_0
                 }
             case StringId::MenuSolve:
                 switch (lang) {
-                case Language::Ukrainian: return L"Розв'язати задачу";
+                case Language::Ukrainian: return L"Розв’язати задачу";
                 default:                 return L"Solve Puzzle";
                 }
             case StringId::MenuUndo:
@@ -396,12 +396,12 @@ namespace Sudoku_3_0
             case StringId::CandidateLevelCurrentCell:
                 switch (lang) {
                 case Language::Ukrainian: return L"Поточна клітинка";
-                default:                 return L"Current cell";
+                default:                 return L"Current Cell";
                 }
             case StringId::CandidateLevelAllCells:
                 switch (lang) {
                 case Language::Ukrainian: return L"Усі клітинки";
-                default:                 return L"All cells";
+                default:                 return L"All Cells";
                 }
 
                 // ---- Menu: Help ----
@@ -428,7 +428,7 @@ namespace Sudoku_3_0
             case StringId::MenuHintsAndTips:
                 switch (lang) {
                 case Language::Ukrainian: return L"Поради";
-                default:                 return L"Hints And Tips";
+                default:                 return L"Hints and Tips";
                 }
             case StringId::MenuKeyboard:
                 switch (lang) {
@@ -480,7 +480,7 @@ namespace Sudoku_3_0
             case StringId::DialogTitleHintsAndTips:
                 switch (lang) {
                 case Language::Ukrainian: return L"Поради";
-                default:                 return L"Hints And Tips";
+                default:                 return L"Hints and Tips";
                 }
             case StringId::DialogTitleKeyboard:
                 switch (lang) {
@@ -506,7 +506,7 @@ namespace Sudoku_3_0
                 }
             case StringId::DialogFixPrompt:
                 switch (lang) {
-                case Language::Ukrainian: return L"Виправлення очистить усі клітинки, значення яких суперечать розв'язку.\nЦе позбавить вас можливості чистої перемоги в цій задачі.";
+                case Language::Ukrainian: return L"Виправлення очистить усі клітинки, значення яких суперечать розв’язку.\nЦе позбавить вас можливості чистої перемоги в цій задачі.";
                 default:                 return L"Fix will clear all cells whose values conflict with the solution.\nThis will disqualify you from a clean win on this puzzle.";
                 }
             case StringId::DialogGiveUpPrompt:
@@ -516,7 +516,7 @@ namespace Sudoku_3_0
                 }
             case StringId::DialogCandidatesPrompt:
                 switch (lang) {
-                case Language::Ukrainian: return L"Показ кандидатів вважається підказкою. Будь-яка задача, яку ви розв'яжете з увімкненим показом, не зарахується як чиста перемога, і вашу серію чистих перемог буде обнулено.\n\nУвімкнути показ кандидатів?";
+                case Language::Ukrainian: return L"Показ кандидатів вважається допомогою. Будь-яка задача, яку ви розв’яжете з увімкненим показом, не зарахується як чиста перемога, і вашу серію чистих перемог буде обнулено.\n\nУвімкнути показ кандидатів?";
                 default:                 return L"Showing candidates counts as assistance. Any puzzle you solve while it is on will not count as a clean win, and your clean win streak will reset.\n\nEnable candidate display?";
                 }
             case StringId::DialogAboutText:
@@ -533,15 +533,15 @@ namespace Sudoku_3_0
             case StringId::DialogRulesText:
                 switch (lang) {
                 case Language::Ukrainian:
-                    return L"Розв'язати задачу судоку може бути непросто, але правила гри досить прості.\n\n"
-                        L"Судоку — це сітка дев'ять на дев'ять клітинок, розділена на дев'ять підсіток або «регіонів» розміром три на три клітинки.\n\n"
+                    return L"Розв’язати задачу судоку може бути непросто, але правила гри досить прості.\n\n"
+                        L"Судоку — це сітка дев’ять на дев’ять клітинок, розділена на дев’ять підсіток або «регіонів» розміром три на три клітинки.\n\n"
                         L"Мета судоку — вписати цифру від 1 до 9 у кожну клітинку так, "
-                        L"щоб кожен горизонтальний рядок, вертикальний стовпець і регіон містили кожну цифру рівно по одному разу.\n\n"
-                        L"Задача судоку має лише один розв'язок.";
+                        L"щоб кожен горизонтальний рядок, вертикальний стовпець і регіон містили кожну цифру рівно один раз.\n\n"
+                        L"Задача судоку має лише один розв’язок.";
                 default:
                     return L"Solving a sudoku puzzle can be rather tricky, but the rules of the game are quite simple.\n\n"
-                        L"A sudoku puzzle is a grid of nine by nine squares or cells, that has been subdivided into "
-                        L"nine subgrids or \"regions\" of three by three cells.\n\n"
+                        L"A sudoku puzzle is a grid of nine by nine cells, divided into "
+                        L"nine subgrids, or “regions”, of three by three cells.\n\n"
                         L"The objective of sudoku is to enter a digit from 1 through 9 in each cell, in such a way "
                         L"that each horizontal row, vertical column and region contains each digit exactly once.\n\n"
                         L"A sudoku puzzle has only one solution.";
@@ -564,79 +564,79 @@ namespace Sudoku_3_0
             case StringId::DialogHintsAndTipsText:
                 switch (lang) {
                 case Language::Ukrainian:
-                    return L"Ви можете зберегти гру в будь-який момент і відкрити її пізніше\n\n"
-                        L"Натисніть на будь-яку клітинку, яку хочете заповнити, щоб побачити варіанти\n\n"
-                        L"Якщо введена вами цифра підсвічена червоним -\n"
-                        L"вона конфліктує з наявними цифрами\n\n"
-                        L"Натисніть кнопку «Підказка», щоб увімкнути режим підказок\n"
-                        L"Натисніть і утримуйте, щоб перетягнути вікно";
+                    return L"Ви можете зберегти гру в будь-який момент і відкрити її пізніше.\n\n"
+                        L"Натисніть на будь-яку клітинку, яку хочете заповнити, щоб побачити варіанти.\n\n"
+                        L"Якщо введену вами цифру підсвічено червоним,\n"
+                        L"вона конфліктує з наявними цифрами.\n\n"
+                        L"Натисніть кнопку «Підказка», щоб увімкнути або вимкнути режим підказок.\n"
+                        L"Натисніть і утримуйте будь-де, щоб перетягнути вікно.";
                 default:
-                    return L"You can save the game anytime and open it later\n\n"
-                        L"Click on any cell you want to fill to see the options\n\n"
-                        L"If the number you entered is highlighted in red -\n"
-                        L"it conflicts with existing numbers\n\n"
-                        L"Click the Hint button to toggle hint mode\n"
-                        L"Press and hold anywhere to drag the window";
+                    return L"You can save the game anytime and open it later.\n\n"
+                        L"Click any cell you want to fill to see the options.\n\n"
+                        L"If a number you entered is highlighted in red,\n"
+                        L"it conflicts with existing numbers.\n\n"
+                        L"Click the Hint button to toggle hint mode.\n"
+                        L"Press and hold anywhere to drag the window.";
                 }
             case StringId::DialogKeyboardText:
                 switch (lang) {
                 case Language::Ukrainian:
-                    return L"Гра повністю підтримує клавіатуру\n\n"
-                        L"Натисніть Tab, щоб вибрати клітинки\n"
-                        L"Використовуйте Tab або клавіші зі стрілками для навігації між клітинками\n"
-                        L"Натисніть Enter або Пробіл, щоб відкрити вибір числа для клітинки\n"
-                        L"Натисніть Backspace або Delete, щоб очистити вибрану клітинку\n"
-                        L"Натисніть цифрову клавішу для швидкого заповнення клітинки\n\n"
-                        L"Усі кнопки мають гарячі клавіші\n"
-                        L"Список гарячих клавіш можна переглянути в головному меню\n"
-                        L"Повторити можна також клавішами Ctrl+Shift+Z";
+                    return L"Гра повністю підтримує клавіатуру.\n\n"
+                        L"Натисніть Tab, щоб вибрати клітинки.\n"
+                        L"Використовуйте Tab або клавіші зі стрілками для навігації між клітинками.\n"
+                        L"Натисніть Enter або Пробіл, щоб відкрити вибір цифри для клітинки.\n"
+                        L"Натисніть Backspace або Delete, щоб очистити вибрану клітинку.\n"
+                        L"Натисніть цифрову клавішу для швидкого заповнення вибраної клітинки.\n\n"
+                        L"Усі кнопки мають гарячі клавіші.\n"
+                        L"Список гарячих клавіш можна переглянути в головному меню.\n"
+                        L"Повторити можна також клавішами Ctrl+Shift+Z.";
                 default:
-                    return L"The game has full keyboard support\n\n"
-                        L"Press Tab to select cells\n"
-                        L"Use Tab or arrow keys to navigate between cells\n"
-                        L"Press Enter or Space to open the number selection for a cell\n"
-                        L"Press Backspace or Delete to clear the selected cell\n"
-                        L"Press a number key to quickly fill the cell\n\n"
-                        L"All buttons have hotkeys\n"
-                        L"You can see the list of hotkeys in the main menu\n"
-                        L"Redo also works with Ctrl+Shift+Z";
+                    return L"The game has full keyboard support.\n\n"
+                        L"Press Tab to select cells.\n"
+                        L"Use Tab or the arrow keys to navigate between cells.\n"
+                        L"Press Enter or Space to open the number selection for a cell.\n"
+                        L"Press Backspace or Delete to clear the selected cell.\n"
+                        L"Press a number key to quickly fill the selected cell.\n\n"
+                        L"All buttons have hotkeys.\n"
+                        L"You can see the list of hotkeys in the main menu.\n"
+                        L"Redo also works with Ctrl+Shift+Z.";
                 }
 
                 // ---- Notifications ----
             case StringId::NotifyMultipleSolutions:
                 switch (lang) {
-                case Language::Ukrainian: return L"Задача має кілька розв'язків!";
-                default:                 return L"The puzzle has multiple solutions!";
+                case Language::Ukrainian: return L"Задача має кілька розв’язків.";
+                default:                 return L"The puzzle has multiple solutions.";
                 }
             case StringId::NotifyNoSolution:
                 switch (lang) {
-                case Language::Ukrainian: return L"Задача не має розв'язку!";
-                default:                 return L"The puzzle has no solution!";
+                case Language::Ukrainian: return L"Задача не має розв’язку.";
+                default:                 return L"The puzzle has no solution.";
                 }
             case StringId::NotifyBoardEmpty:
                 switch (lang) {
-                case Language::Ukrainian: return L"Поле порожнє!";
-                default:                 return L"The board is empty!";
+                case Language::Ukrainian: return L"Поле порожнє.";
+                default:                 return L"The board is empty.";
                 }
             case StringId::NotifyFileSaveError:
                 switch (lang) {
-                case Language::Ukrainian: return L"Не вдалося записати файл!";
-                default:                 return L"Could not write the file!";
+                case Language::Ukrainian: return L"Не вдалося записати файл.";
+                default:                 return L"Could not write the file.";
                 }
             case StringId::NotifyFileLoadError:
                 switch (lang) {
-                case Language::Ukrainian: return L"Файл збереження пошкоджено і не може бути завантажено.";
+                case Language::Ukrainian: return L"Файл збереження пошкоджено, тому його не вдалося завантажити.";
                 default:                 return L"The save file is corrupted and could not be loaded.";
                 }
             case StringId::NotifyUnsupportedVersion:
                 switch (lang) {
-                case Language::Ukrainian: return L"Це збереження створено новішою версією Судоку і не може бути відкрите. Версія збереження: ";
+                case Language::Ukrainian: return L"Це збереження створено новішою версією Судоку, тому його неможливо відкрити. Версія збереження: ";
                 default:                 return L"This save was created by a newer version of Sudoku and cannot be opened. Save version: ";
                 }
             case StringId::NotifyUnexpectedError:
                 switch (lang) {
                 case Language::Ukrainian: return L"Сталася неочікувана помилка, і застосунок буде закрито.\n\n";
-                default:                 return L"An unexpected error occurred and the application must close.\n\n";
+                default:                 return L"An unexpected error occurred and the app must close.\n\n";
                 }
             case StringId::NotifyGameSavedAfterError:
                 // Shown after NotifyUnexpectedError, before the error details
@@ -667,7 +667,7 @@ namespace Sudoku_3_0
                 // ---- End-of-game message ----
             case StringId::EndWin:
                 switch (lang) {
-                case Language::Ukrainian: return L"Вітаємо! Задачу розв'язано!";
+                case Language::Ukrainian: return L"Вітаємо! Задачу розв’язано!";
                 default:                 return L"Congratulations! You solved the puzzle!";
                 }
             case StringId::EndWinClean:
@@ -682,7 +682,7 @@ namespace Sudoku_3_0
                 }
             case StringId::EndGiveUp:
                 switch (lang) {
-                case Language::Ukrainian: return L"Ви здалися. Ось розв'язок.";
+                case Language::Ukrainian: return L"Ви здалися. Ось розв’язок.";
                 default:                 return L"You gave up. Here is the solution.";
                 }
             case StringId::StatDifficulty:
@@ -692,12 +692,12 @@ namespace Sudoku_3_0
                 }
             case StringId::StatClues:
                 switch (lang) {
-                case Language::Ukrainian: return L"({0} підказок)";
+                case Language::Ukrainian: return L"(заданих цифр: {0})";
                 default:                 return L"({0} clues)";
                 }
             case StringId::StatTime:
                 switch (lang) {
-                case Language::Ukrainian: return L"Витрачено часу: ";
+                case Language::Ukrainian: return L"Витрачений час: ";
                 default:                 return L"Time taken: ";
                 }
             case StringId::StatRestarts:
@@ -749,7 +749,7 @@ namespace Sudoku_3_0
                 }
             case StringId::ButtonCopySolution:
                 switch (lang) {
-                case Language::Ukrainian: return L"Копія розв'язку";
+                case Language::Ukrainian: return L"Копія розв’язку";
                 default:                 return L"Copy Solution";
                 }
             case StringId::MenuPastePuzzle:
@@ -764,13 +764,13 @@ namespace Sudoku_3_0
                 }
             case StringId::MenuCopySolution:
                 switch (lang) {
-                case Language::Ukrainian: return L"Скопіювати розв'язок";
+                case Language::Ukrainian: return L"Скопіювати розв’язок";
                 default:                 return L"Copy Solution";
                 }
             case StringId::NotifyInvalidPuzzleString:
                 switch (lang) {
-                case Language::Ukrainian: return L"Неправильний рядок! Потрібно 81 цифру (1-9 або 0/крапка для порожніх).";
-                default:                 return L"Invalid puzzle string! Expected 81 digits (1-9 or 0/dot for empty cells).";
+                case Language::Ukrainian: return L"Неправильний рядок задачі. Потрібна 81 цифра (1–9, а для порожніх клітинок — 0 або крапка).";
+                default:                 return L"Invalid puzzle string. Expected 81 digits (1–9 or 0/dot for empty cells).";
                 }
             case StringId::NotifyClipboardBusy:
                 switch (lang) {
@@ -782,67 +782,67 @@ namespace Sudoku_3_0
             case StringId::FeatureNewGame:
                 switch (lang) {
                 case Language::Ukrainian: return L"Нова гра — розпочати нову гру";
-                default:                 return L"New Game - start a new game";
+                default:                 return L"New Game — start a new game";
                 }
             case StringId::FeatureRestart:
                 switch (lang) {
                 case Language::Ukrainian: return L"Спочатку — перезапустити поточну гру";
-                default:                 return L"Restart - restart the current game";
+                default:                 return L"Restart — restart the current game";
                 }
             case StringId::FeaturePencil:
                 switch (lang) {
                 case Language::Ukrainian: return L"Олівець — увімкнути або вимкнути режим олівця для позначок";
-                default:                 return L"Pencil - toggle pencil mode to add or remove pencil marks";
+                default:                 return L"Pencil — toggle pencil mode to add or remove pencil marks";
                 }
             case StringId::FeatureHint:
                 switch (lang) {
                 case Language::Ukrainian: return L"Підказка — увімкнути або вимкнути режим підказок для відкриття прихованих клітинок";
-                default:                 return L"Hint - toggle hint mode to reveal hidden cells";
+                default:                 return L"Hint — toggle hint mode to reveal hidden cells";
                 }
             case StringId::FeatureFix:
                 switch (lang) {
                 case Language::Ukrainian: return L"Виправити — видалити всі неправильні здогади";
-                default:                 return L"Fix - remove all incorrect guesses";
+                default:                 return L"Fix — remove all incorrect guesses";
                 }
             case StringId::FeatureGiveUp:
                 switch (lang) {
-                case Language::Ukrainian: return L"Здатися — показати розв'язок поточної задачі";
-                default:                 return L"Give Up - show the solution to the current puzzle";
+                case Language::Ukrainian: return L"Здатися — показати розв’язок поточної задачі";
+                default:                 return L"Give Up — show the solution to the current puzzle";
                 }
             case StringId::FeatureUndo:
                 switch (lang) {
                 case Language::Ukrainian: return L"Відмінити — скасувати останній хід або групу ходів";
-                default:                 return L"Undo - undo the last move or batch of moves";
+                default:                 return L"Undo — undo the last move or batch of moves";
                 }
             case StringId::FeatureRedo:
                 switch (lang) {
                 case Language::Ukrainian: return L"Повторити — повернути останній відмінений хід або групу ходів";
-                default:                 return L"Redo - redo the last undone move or batch of moves";
+                default:                 return L"Redo — redo the last undone move or batch of moves";
                 }
             case StringId::FeatureEnterPuzzle:
                 switch (lang) {
                 case Language::Ukrainian: return L"Ввести задачу — ввести власну задачу судоку";
-                default:                 return L"Enter Puzzle - enter a custom sudoku puzzle";
+                default:                 return L"Enter Puzzle — enter a custom sudoku puzzle";
                 }
             case StringId::FeatureSolve:
                 switch (lang) {
-                case Language::Ukrainian: return L"Розв'язати задачу — розв'язати власну задачу судоку";
-                default:                 return L"Solve Puzzle - solve a custom sudoku puzzle";
+                case Language::Ukrainian: return L"Розв’язати задачу — розв’язати власну задачу судоку";
+                default:                 return L"Solve Puzzle — solve a custom sudoku puzzle";
                 }
             case StringId::FeatureCopyPuzzle:
                 switch (lang) {
                 case Language::Ukrainian: return L"Скопіювати задачу — скопіювати поточну задачу в буфер обміну";
-                default:                 return L"Copy Puzzle - copy the current puzzle to the clipboard";
+                default:                 return L"Copy Puzzle — copy the current puzzle to the clipboard";
                 }
             case StringId::FeaturePastePuzzle:
                 switch (lang) {
                 case Language::Ukrainian: return L"Вставити задачу — завантажити задачу з буфера обміну";
-                default:                 return L"Paste Puzzle - load a puzzle from the clipboard";
+                default:                 return L"Paste Puzzle — load a puzzle from the clipboard";
                 }
             case StringId::FeatureCopySolution:
                 switch (lang) {
-                case Language::Ukrainian: return L"Скопіювати розв'язок — скопіювати розв'язок власної задачі в буфер обміну";
-                default:                 return L"Copy Solution - copy the solution of a solved custom puzzle to the clipboard";
+                case Language::Ukrainian: return L"Скопіювати розв’язок — скопіювати розв’язок власної задачі в буфер обміну";
+                default:                 return L"Copy Solution — copy the solution to a solved custom puzzle to the clipboard";
                 }
 
                 // ---- Screen reader cell names ----
@@ -883,7 +883,7 @@ namespace Sudoku_3_0
                 }
             case StringId::CellSolved:
                 switch (lang) {
-                case Language::Ukrainian: return L"розв'язана";
+                case Language::Ukrainian: return L"розв’язана";
                 default:                 return L"solved";
                 }
             case StringId::CellConflict:
