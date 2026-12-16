@@ -354,12 +354,12 @@ namespace Sudoku_3_0
                 }
             case StringId::MenuUndo:
                 switch (lang) {
-                case Language::Ukrainian: return L"Відмінити";
+                case Language::Ukrainian: return L"Назад";
                 default:                 return L"Undo";
                 }
             case StringId::MenuRedo:
                 switch (lang) {
-                case Language::Ukrainian: return L"Повторити";
+                case Language::Ukrainian: return L"Вперед";
                 default:                 return L"Redo";
                 }
 
@@ -568,14 +568,14 @@ namespace Sudoku_3_0
                         L"Натисніть на будь-яку клітинку, яку хочете заповнити, щоб побачити варіанти.\n\n"
                         L"Якщо введену вами цифру підсвічено червоним,\n"
                         L"вона конфліктує з наявними цифрами.\n\n"
-                        L"Натисніть кнопку «Підказка», щоб увімкнути або вимкнути режим підказок.\n"
+                        L"Натисніть кнопку «Підказка», щоб увімкнути або вимкнути режим підказок.\n\n"
                         L"Натисніть і утримуйте будь-де, щоб перетягнути вікно.";
                 default:
                     return L"You can save the game anytime and open it later.\n\n"
                         L"Click any cell you want to fill to see the options.\n\n"
                         L"If a number you entered is highlighted in red,\n"
                         L"it conflicts with existing numbers.\n\n"
-                        L"Click the Hint button to toggle hint mode.\n"
+                        L"Click the Hint button to toggle hint mode.\n\n"
                         L"Press and hold anywhere to drag the window.";
                 }
             case StringId::DialogKeyboardText:
@@ -589,7 +589,7 @@ namespace Sudoku_3_0
                         L"Натисніть цифрову клавішу для швидкого заповнення вибраної клітинки.\n\n"
                         L"Усі кнопки мають гарячі клавіші.\n"
                         L"Список гарячих клавіш можна переглянути в головному меню.\n"
-                        L"Повторити можна також клавішами Ctrl+Shift+Z.";
+                        L"Дію «Вперед» також можна виконати клавішами Ctrl+Shift+Z.";
                 default:
                     return L"The game has full keyboard support.\n\n"
                         L"Press Tab to select cells.\n"
@@ -759,12 +759,12 @@ namespace Sudoku_3_0
                 }
             case StringId::MenuCopyPuzzle:
                 switch (lang) {
-                case Language::Ukrainian: return L"Скопіювати задачу";
+                case Language::Ukrainian: return L"Копія задачі";
                 default:                 return L"Copy Puzzle";
                 }
             case StringId::MenuCopySolution:
                 switch (lang) {
-                case Language::Ukrainian: return L"Скопіювати розв’язок";
+                case Language::Ukrainian: return L"Копія розв’язку";
                 default:                 return L"Copy Solution";
                 }
             case StringId::NotifyInvalidPuzzleString:
@@ -811,12 +811,12 @@ namespace Sudoku_3_0
                 }
             case StringId::FeatureUndo:
                 switch (lang) {
-                case Language::Ukrainian: return L"Відмінити — скасувати останній хід або групу ходів";
+                case Language::Ukrainian: return L"Назад — скасувати останній хід або групу ходів";
                 default:                 return L"Undo — undo the last move or batch of moves";
                 }
             case StringId::FeatureRedo:
                 switch (lang) {
-                case Language::Ukrainian: return L"Повторити — повернути останній відмінений хід або групу ходів";
+                case Language::Ukrainian: return L"Вперед — повернути останній відмінений хід або групу ходів";
                 default:                 return L"Redo — redo the last undone move or batch of moves";
                 }
             case StringId::FeatureEnterPuzzle:
@@ -831,7 +831,7 @@ namespace Sudoku_3_0
                 }
             case StringId::FeatureCopyPuzzle:
                 switch (lang) {
-                case Language::Ukrainian: return L"Скопіювати задачу — скопіювати поточну задачу в буфер обміну";
+                case Language::Ukrainian: return L"Копія задачі — скопіювати поточну задачу в буфер обміну";
                 default:                 return L"Copy Puzzle — copy the current puzzle to the clipboard";
                 }
             case StringId::FeaturePastePuzzle:
@@ -841,7 +841,7 @@ namespace Sudoku_3_0
                 }
             case StringId::FeatureCopySolution:
                 switch (lang) {
-                case Language::Ukrainian: return L"Скопіювати розв’язок — скопіювати розв’язок власної задачі в буфер обміну";
+                case Language::Ukrainian: return L"Копія розв’язку — скопіювати розв’язок власної задачі в буфер обміну";
                 default:                 return L"Copy Solution — copy the solution to a solved custom puzzle to the clipboard";
                 }
 
