@@ -30,7 +30,8 @@ namespace Sudoku_3_0
 
         // ---- Number pad ----
         static initonly System::Drawing::Font^ PadDigit = Digit(24);
-        // Largest size for the Clear and Cancel labels, which shrink from it to fit their buttons
+        // Largest size for the bold Clear and Cancel labels (see PadLabel), which shrink from
+        // it to fit their buttons
         literal float PadLabelMaxSize = 14.25F;
 
         // Factories for fonts sized at run time. The caller owns the font and disposes it.
@@ -40,6 +41,14 @@ namespace Sudoku_3_0
         {
             return gcnew System::Drawing::Font(TextFamily, points,
                 System::Drawing::FontStyle::Regular, System::Drawing::GraphicsUnit::Point);
+        }
+
+        // Bold label text at a size in points, for the number pad's Clear and Cancel, so their
+        // weight matches the bold digits beside them
+        static System::Drawing::Font^ PadLabel(float points)
+        {
+            return gcnew System::Drawing::Font(TextFamily, points,
+                System::Drawing::FontStyle::Bold, System::Drawing::GraphicsUnit::Point);
         }
 
         // Pencil marks, sized in pixels from the cell's pixel size so they stay in proportion

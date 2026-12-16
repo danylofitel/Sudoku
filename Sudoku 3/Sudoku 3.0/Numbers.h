@@ -469,7 +469,7 @@ namespace Sudoku_3_0
 
         for (float size = Fonts::PadLabelMaxSize; ; size -= step)
         {
-            System::Drawing::Font^ font = Fonts::Text(size);
+            System::Drawing::Font^ font = Fonts::PadLabel(size);
             if (size - step < minimumSize
                 || (labelFits(this->buttonClear->Text, font, clearW - margin)
                     && labelFits(this->buttonCancel->Text, font, cancelW - margin)))
